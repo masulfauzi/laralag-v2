@@ -5,10 +5,11 @@
 
 @section('main')
 <div class="page-heading">
-    <div class="page-title">
-        <div class="row mb-2">
+    <div class="page-title mb-4">
+        <div class="row align-items-end mb-2">
             <div class="col-12 col-md-6 order-md-1 order-last">
-                <h3>Manajemen Data {{ $title }}</h3>
+                <p class="kt-eyebrow mb-1">Data Management</p>
+                <h3 class="mb-0">{{ $title }}</h3>
             </div>
             <div class="col-12 col-md-6 order-md-2 order-first">
                 <nav aria-label="breadcrumb" class="breadcrumb-header float-start float-lg-end">
@@ -22,27 +23,24 @@
     </div>
 
     <section class="section">
-        <div class="card">
-            <h6 class="card-header">
-                Tabel Data {{ $title }}
-            </h6>
+        <div class="card kt-table-card">
             <div class="card-body">
-                <div class="row">
-                    <div class="col-9">
+                <div class="row align-items-center mb-3 g-2">
+                    <div class="col-12 col-md-9">
                         <form action="{{ route('menu.index') }}" method="get">
-                            <div class="form-group col-md-3 has-icon-left position-relative">
-                                <input type="text" class="form-control" value="{{ request()->get('search') }}" name="search" placeholder="Search">
+                            <div class="form-group has-icon-left position-relative kt-search-input">
+                                <input type="text" class="form-control rounded-pill" value="{{ request()->get('search') }}" name="search" placeholder="Search">
                                 <div class="form-control-icon"><i class="fa fa-search"></i></div>
                             </div>
                         </form>
                     </div>
-                    <div class="col-3">
+                    <div class="col-12 col-md-3 text-md-end">
                         {!! button('menu.create', 'Menu') !!}
                     </div>
                 </div>
                 @include('include.flash')
                 <div class="table-responsive-md col-12">
-                    <table class="table" id="table1">
+                    <table class="table table-hover align-middle kt-table" id="table1">
                         <thead>
                             <tr>
                                 <th width="15">No</th>
