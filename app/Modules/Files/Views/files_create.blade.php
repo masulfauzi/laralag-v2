@@ -2,10 +2,11 @@
 
 @section('main')
 <div class="page-heading">
-    <div class="page-title">
+    <div class="page-title mb-4">
         <div class="row">
             <div class="col-12 col-md-6 order-md-1 order-last">
-                <h3>Manajemen Data {{ $title }}</h3>
+                <p class="kt-eyebrow mb-1">Entry Management</p>
+                <h3 class="mb-0">Form Tambah {{ $title }}</h3>
             </div>
             <div class="col-12 col-md-6 order-md-2 order-first">
                 <nav aria-label="breadcrumb" class="breadcrumb-header float-start float-lg-end">
@@ -20,17 +21,18 @@
     </div>
 
     <section class="section">
-        <div class="card">
-            <h6 class="card-header">
-                Form Tambah Data {{ $title }}
-            </h6>
+        <div class="card kt-form-card">
+            <div class="card-header d-flex align-items-center gap-2">
+                <i class="fa fa-info-circle text-primary"></i>
+                <span>Form Tambah Data {{ $title }}</span>
+            </div>
             <div class="card-body">
                 @include('include.flash')
                 <form class="form form-horizontal" action="{{ route('files.store') }}" method="POST">
                     <div class="form-body">
                         @csrf
                         @foreach ($forms as $key => $field)
-                            <div class="row">
+                            <div class="row mb-3">
                                 <div class="col-md-3 text-sm-start text-md-end pt-2">
                                     <label>{{ $field['label'] }}</label>
                                 </div>
@@ -44,9 +46,9 @@
                                 </div>
                             </div>
                         @endforeach
-                        <div class="offset-md-3 ps-2">
-                            <button class="btn btn-primary" type="submit">Simpan</button> &nbsp;
-                            <a href="{{ route('files.index') }}" class="btn btn-secondary">Batal</a>
+                        <div class="offset-md-3 ps-2 pt-2 d-flex gap-2">
+                            <button class="btn btn-primary icon icon-left" type="submit"><i class="fa fa-arrow-right"></i> Simpan</button>
+                            <a href="{{ route('files.index') }}" class="btn btn-outline-secondary">Batal</a>
                         </div>
                   </div>
                 </form>
