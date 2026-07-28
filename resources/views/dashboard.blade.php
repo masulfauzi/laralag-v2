@@ -26,7 +26,7 @@
     @include('include.flash')
     <section class="row">
         <div class="col-12 col-lg-9">
-            <div class="row g-3">
+            <div class="row g-3 mb-3">
                 <div class="col-6 col-lg-3 col-md-6">
                     <div class="card kt-stat-card h-100">
                         <div class="card-body p-4">
