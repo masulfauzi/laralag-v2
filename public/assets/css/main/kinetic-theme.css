@@ -322,6 +322,17 @@ label {
     background-color: var(--kt-surface-container-lowest);
 }
 
+/* ---------- Selectize (foreign-key/select fields on generated forms) ---------- */
+.selectize-input {
+    border: 1px solid var(--kt-outline-variant);
+    border-radius: var(--kt-radius-sm);
+}
+
+.selectize-input.focus {
+    border-color: var(--kt-primary-accent);
+    box-shadow: 0 0 0 .2rem rgba(37, 99, 235, .15);
+}
+
 /* ---------- Alerts ---------- */
 .alert {
     border: none;
