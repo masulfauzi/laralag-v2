@@ -26,72 +26,48 @@
     @include('include.flash')
     <section class="row">
         <div class="col-12 col-lg-9">
-            <div class="row">
+            <div class="row g-3">
                 <div class="col-6 col-lg-3 col-md-6">
-                    <div class="card">
-                        <div class="card-body px-3 py-4-5">
-                            <div class="row">
-                                <div class="col-md-4">
-                                    <div class="stats-icon purple">
-                                        <i class="iconly-boldShow"></i>
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <h6 class="text-muted font-semibold">Registered Users</h6>
-                                    <h6 class="font-extrabold mb-0">112.000</h6>
-                                </div>
+                    <div class="card kt-stat-card h-100">
+                        <div class="card-body p-4">
+                            <div class="kt-stat-icon kt-stat-icon-purple mb-3">
+                                <i class="iconly-boldShow"></i>
                             </div>
+                            <p class="kt-stat-label mb-1">Registered Users</p>
+                            <h3 class="kt-stat-value mb-0">112.000</h3>
                         </div>
                     </div>
                 </div>
                 <div class="col-6 col-lg-3 col-md-6">
-                    <div class="card">
-                        <div class="card-body px-3 py-4-5">
-                            <div class="row">
-                                <div class="col-md-4">
-                                    <div class="stats-icon blue">
-                                        <i class="iconly-boldProfile"></i>
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <h6 class="text-muted font-semibold">Active Roles</h6>
-                                    <h6 class="font-extrabold mb-0">{{ count(session('roles')) }}</h6>
-                                </div>
+                    <div class="card kt-stat-card h-100">
+                        <div class="card-body p-4">
+                            <div class="kt-stat-icon kt-stat-icon-blue mb-3">
+                                <i class="iconly-boldProfile"></i>
                             </div>
+                            <p class="kt-stat-label mb-1">Active Roles</p>
+                            <h3 class="kt-stat-value mb-0">{{ count(session('roles')) }}</h3>
                         </div>
                     </div>
                 </div>
                 <div class="col-6 col-lg-3 col-md-6">
-                    <div class="card">
-                        <div class="card-body px-3 py-4-5">
-                            <div class="row">
-                                <div class="col-md-4">
-                                    <div class="stats-icon green">
-                                        <i class="iconly-boldAdd-User"></i>
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <h6 class="text-muted font-semibold">Page Views</h6>
-                                    <h6 class="font-extrabold mb-0">80.000</h6>
-                                </div>
+                    <div class="card kt-stat-card h-100">
+                        <div class="card-body p-4">
+                            <div class="kt-stat-icon kt-stat-icon-green mb-3">
+                                <i class="iconly-boldAdd-User"></i>
                             </div>
+                            <p class="kt-stat-label mb-1">Page Views</p>
+                            <h3 class="kt-stat-value mb-0">80.000</h3>
                         </div>
                     </div>
                 </div>
                 <div class="col-6 col-lg-3 col-md-6">
-                    <div class="card">
-                        <div class="card-body px-3 py-4-5">
-                            <div class="row">
-                                <div class="col-md-4">
-                                    <div class="stats-icon red">
-                                        <i class="iconly-boldBookmark"></i>
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <h6 class="text-muted font-semibold">Active Users</h6>
-                                    <h6 class="font-extrabold mb-0">112</h6>
-                                </div>
+                    <div class="card kt-stat-card kt-stat-card-highlight h-100">
+                        <div class="card-body p-4">
+                            <div class="kt-stat-icon kt-stat-icon-light mb-3">
+                                <i class="iconly-boldBookmark"></i>
                             </div>
+                            <p class="kt-stat-label mb-1">Active Users</p>
+                            <h3 class="kt-stat-value mb-0">112</h3>
                         </div>
                     </div>
                 </div>
