@@ -328,6 +328,25 @@ label {
     border-radius: var(--kt-radius-sm);
 }
 
+/* ---------- Auth pages (login/register/etc.) ---------- */
+.kt-auth-body {
+    background-color: var(--kt-surface);
+}
+
+.kt-auth-card {
+    background-color: var(--kt-surface-container-lowest);
+    border: none;
+    border-radius: var(--kt-radius-lg, 1rem);
+    box-shadow: var(--kt-shadow-md);
+    max-width: 960px;
+    width: 100%;
+}
+
+.kt-auth-panel {
+    background-color: var(--kt-primary);
+    background-image: linear-gradient(160deg, var(--kt-primary) 0%, #003ea8 100%);
+}
+
 /* ---------- Dark mode: keep the toggle legible without a full redesign ---------- */
 body.theme-dark {
     --kt-surface: #191b23;
