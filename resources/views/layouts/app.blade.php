@@ -144,7 +144,7 @@
                         <p>{{ date('Y') }} &copy; {{ config('app.name') }}</p>
                     </div>
                     <div class="float-end">
-                        <p>Crafted with <span class=""><i class="bi bi-tornado"></i> Laralag</span> by <a href="https://tugutech.net">Tugutech</a></p>
+                        <p>Crafted with <span class=""><i class="bi bi-tornado"></i> Larator</span></p>
                     </div>
                 </div>
             </footer>

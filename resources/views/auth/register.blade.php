@@ -1,7 +1,7 @@
 <x-guest-layout>
     <p class="kt-eyebrow mb-1">Join the platform</p>
     <h2 class="fw-bold mb-1">Buat akun baru</h2>
-    <p class="text-muted mb-4">Mulai kelola operasional Anda dengan Laralag.</p>
+    <p class="text-muted mb-4">Mulai kelola operasional Anda dengan Larator.</p>
 
     <form method="POST" action="{{ route('register') }}">
         @csrf
